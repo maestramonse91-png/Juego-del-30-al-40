@@ -1,0 +1,6 @@
+{
+  "name": "La Dulcería de los Números",
+  "description": "Videojuego educativo de una tienda de caramelos para que niños de 6 años aprendan a contar del 1 al 40, reconocer números, remarcar, escuchar dictados y completar secuencias en 7 niveles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
